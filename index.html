@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aliyah-my-Love</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+</body>
+ <!-- Floating Hearts Background -->
+ <div class="floating-hearts" id="hearts-container"></div>
+    
+ <!-- Header -->
+ <header>
+     <div class="container header-content">
+         <h1>For Aliyahh <span class="heart-icon">💖</span></h1>
+         <p>A special website created just for you, to show how much you mean to me. Every moment with you is a treasure.</p>
+     </div>
+ </header>
+ 
+ <!-- Navigation -->
+ <nav>
+     <div class="container nav-container">
+         <div class="logo">Aliyahh 💝</div>
+         <ul class="nav-links">
+             <li><a href="#about">About Her</a></li>
+             <li><a href="#memories">Memories</a></li>
+             <li><a href="#love-meter">Love Meter</a></li>
+             <li><a href="#message">Leave a Message</a></li>
+         </ul>
+     </div>
+ </nav>
+ 
+ <!-- Main Content -->
+ <main class="container">
+     <!-- About Section -->
+     <section id="about" class="section">
+         <h2 class="section-title">About Aliyahh</h2>
+         <div class="about-content">
+             <div class="about-text">
+                 <p>This website is dedicated to the most amazing person in my life - Aliyahh. She is:</p>
+                 <ul style="margin-top: 1rem; margin-left: 1.5rem;">
+                     <li>Beautiful inside and out</li>
+                     <li>Incredibly kind and thoughtful</li>
+                     <li>Always knows how to make me smile</li>
+                     <li>The best partner I could ever ask for</li>
+                     <li>My inspiration every single day</li>
+                 </ul>
+                 <p style="margin-top: 1.5rem;">Aliyahh, you light up my world in ways I never thought possible. Every day with you is a gift, and I'm so grateful for your love, your laughter, and your beautiful soul.</p>
+             </div>
+             <div class="about-image">
+                 <!-- Placeholder for image - in a real site you would add her photo -->
+                 <div style="background: linear-gradient(135deg, var(--primary-color), var(--dark-color)); height: 400px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem;">
+                     <div style="text-align: center; padding: 2rem;">
+                         <i class="fas fa-heart" style="font-size: 4rem; margin-bottom: 1rem;"></i>
+                         <p><img src="./Assets/WhatsApp Image 2026-01-17 at 05.05.11.jpeg" alt=""></p>
+                     </div>
+                 </div>
+             </div>
+         </div>
+     </section>
+     
+     <!-- Memories Section -->
+     <section id="memories" class="section">
+         <h2 class="section-title">Special Memories</h2>
+         <div class="memories-container">
+             <div class="memory-card">
+                 <div class="memory-img">
+                     <i class="fas fa-star"></i>
+                 </div>
+                 <div class="memory-content">
+                     <h3>Our First Meeting</h3>
+                     <p>The day we first met will always be one of the best days of my life. I knew from that moment that you were someone special.</p>
+                 </div>
+             </div>
+             <div class="memory-card">
+                 <div class="memory-img">
+                     <i class="fas fa-heart"></i>
+                 </div>
+                 <div class="memory-content">
+                     <h3>Favourite notification</h3>
+                     <p>You are my favourite notification , seeing ur messaging icon makes my day.</p>
+                 </div>
+             </div>
+             <div class="memory-card">
+                 <div class="memory-img">
+                     <i class="fas fa-laugh-beam"></i>
+                 </div>
+                 <div class="memory-content">
+                     <h3>Endless Laughter</h3>
+                     <p>One of my favorite things about us is how much we laugh together. You bring so much joy into my life.</p>
+                 </div>
+             </div>
+         </div>
+     </section>
+     
+     <!-- Love Meter Section -->
+     <section id="love-meter" class="section">
+         <h2 class="section-title">Our Love Meter</h2>
+         <div class="love-meter-container">
+             <p>How much do you think i  love you? Let's find out!</p>
+             <div class="love-percentage" id="lovePercent">0%</div>
+             <div class="love-meter">
+                 <div class="love-meter-fill" id="loveMeterFill"></div>
+             </div>
+             <button class="love-btn" id="measureLove">Measure Our Love 💖</button>
+             <p id="loveMessage" style="margin-top: 1.5rem; font-style: italic;"></p>
+         </div>
+     </section>
+     
+     <!-- Message Form -->
+     <section id="message" class="section">
+         <h2 class="section-title">Leave a Message for Fawaz</h2>
+         <div class="message-form">
+             <form id="messageForm">
+                 <div class="form-group">
+                     <label for="sender">Your Name:</label>
+                     <input type="text" id="sender" name="sender" placeholder="Enter your name" required>
+                 </div>
+                 <div class="form-group">
+                     <label for="messageText">Your Message:</label>
+                     <textarea id="messageText" name="message" rows="5" placeholder="Write a sweet message for Aliyahh..." required></textarea>
+                 </div>
+                 <button type="submit" class="love-btn">Send Message 💌</button>
+             </form>
+             <div id="messageDisplay" style="margin-top: 2rem; padding: 1.5rem; background-color: var(--accent-color); border-radius: 10px; display: none;">
+                 <h3>Latest Message:</h3>
+                 <p id="displayedMessage"></p>
+                 <p id="messageSender" style="text-align: right; font-weight: bold; margin-top: 1rem;"></p>
+             </div>
+         </div>
+     </section>
+ </main>
+ 
+ <!-- Footer -->
+ <footer>
+     <div class="footer-hearts">💖 💕 💞 💓 💗</div>
+     <p>Made with infinite love for Aliyahh</p>
+     <p style="margin-top: 1rem; opacity: 0.8;">This website is a gift to show how much she means to me.</p>
+ </footer>
+
+ <script>
+    // Create floating hearts
+    function createHearts() {
+        const heartsContainer = document.getElementById('hearts-container');
+        const heartCount = 30;
+        
+        for (let i = 0; i < heartCount; i++) {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤';
+            
+            // Random position and size
+            const size = Math.random() * 20 + 10;
+            const left = Math.random() * 100;
+            const delay = Math.random() * 15;
+            
+            heart.style.left = `${left}vw`;
+            heart.style.fontSize = `${size}px`;
+            heart.style.animationDelay = `${delay}s`;
+            
+            heartsContainer.appendChild(heart);
+        }
+    }
+    
+    // Love Meter Functionality
+    document.getElementById('measureLove').addEventListener('click', function() {
+        const lovePercent = document.getElementById('lovePercent');
+        const loveMeterFill = document.getElementById('loveMeterFill');
+        const loveMessage = document.getElementById('loveMessage');
+        
+        // Reset to 0
+        lovePercent.textContent = '0%';
+        loveMeterFill.style.width = '0%';
+        
+        // Animate to a random high percentage (between 95% and 100%)
+        const targetPercent = 95 + Math.floor(Math.random() * 6);
+        
+        let currentPercent = 0;
+        const interval = setInterval(() => {
+            if (currentPercent >= targetPercent) {
+                clearInterval(interval);
+                
+                // Display a romantic message
+                const messages = [
+                    "My love for you is infinite and grows stronger every day!",
+                    "You are my everything, Aliyahh! I love you more than words can express.",
+                    "My love for you is immeasurable, but this meter tries its best!",
+                    "Every moment with you makes me fall in love all over again.",
+                    "You complete me in ways I never knew were possible. I love you endlessly!"
+                ];
+                
+                const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+                loveMessage.textContent = randomMessage;
+            } else {
+                currentPercent++;
+                lovePercent.textContent = `${currentPercent}%`;
+                loveMeterFill.style.width = `${currentPercent}%`;
+            }
+        }, 20);
+    });
+    
+    // Message Form Functionality
+    document.getElementById('messageForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const sender = document.getElementById('sender').value;
+        const messageText = document.getElementById('messageText').value;
+        
+        // Display the message
+        document.getElementById('displayedMessage').textContent = messageText;
+        document.getElementById('messageSender').textContent = `- ${sender}`;
+        document.getElementById('messageDisplay').style.display = 'block';
+        
+        // Clear the form
+        document.getElementById('messageForm').reset();
+        
+        // Show a confirmation
+        alert(`Thank you, ${sender}! Your message for Aliyahh has been saved.`);
+    });
+    
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+    
+    // Initialize the website when DOM is loaded
+    document.addEventListener('DOMContentLoaded', function() {
+        createHearts();
+        
+        // Add a welcome message in console
+        console.log("%c💖 Welcome to Aliyahh's Website! 💖", "color: #ff4d8d; font-size: 18px; font-weight: bold;");
+        console.log("%cThis website was created with love for an amazing person.", "color: #ff4d8d; font-size: 14px;");
+    });
+</script>
+</html>
